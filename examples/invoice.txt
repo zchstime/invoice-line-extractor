@@ -1,0 +1,7 @@
+EXAMPLE INVOICE — SYNTHETIC DATA
+
+Design review | 2 | $75.00
+Prototype export | 1 | $120.00
+Hosting credit | 3 | $10.00
+
+Total: $300.00
