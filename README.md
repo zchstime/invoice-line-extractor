@@ -28,7 +28,13 @@ cd invoice-line-extractor
 python -m pip install -e .
 
 invoice-lines examples/invoice.txt --output invoice.md
+invoice-lines examples/invoice-comma.txt --locale comma --csv items.csv
 ```
+
+By default, quantities, unit prices and totals use a decimal point (`--locale dot`).
+Use `--locale comma` for input such as `Ink, blue | 1,5 | €4,50`. Only the numeric
+fields are converted; commas in descriptions are kept. Use one decimal convention
+per invoice and omit thousands separators. Report and CSV numbers still use dots.
 
 Use the synthetic [`examples/`](examples/) data for a safe first run. Run `invoice-lines --help` for the complete command reference.
 
